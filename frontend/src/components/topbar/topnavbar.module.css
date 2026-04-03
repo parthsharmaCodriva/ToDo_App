@@ -1,0 +1,30 @@
+.container{
+    background-color: white;
+    height: 8%;
+    padding: 10px ;
+    display: flex;
+    gap: 4;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid gray;
+    flex-wrap: wrap;
+}
+
+.heading{
+    font-size: 1rem;
+ 
+
+}
+
+.btn{
+    font-size: 1rem;
+    background-color: dodgerblue;
+    padding: 4px 8px;
+    
+}
+
+@media (min-width:1024px) {
+    .heading{
+        font-size: 1.5rem;
+    }
+}

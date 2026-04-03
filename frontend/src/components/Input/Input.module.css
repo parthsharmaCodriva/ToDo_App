@@ -1,0 +1,18 @@
+.label{
+    font-size: 1rem;
+}
+.base{
+    width: 120px;
+    padding: 5px ;
+    border-radius: 10px;
+}
+
+.straight{
+    border-radius: none;
+}
+
+@media (min-width:1024px) {
+    .label{
+        font-size: 1.5rem;
+    }
+}

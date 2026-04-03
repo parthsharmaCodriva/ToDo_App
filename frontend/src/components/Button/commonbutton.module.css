@@ -1,0 +1,28 @@
+.base{
+    padding: 10px 5px;
+    border-radius: 0.5rem;
+    font-size: 1rem;
+    border-color: white;
+}
+
+.primary{
+    background-color: blue;
+    color: white;
+}
+
+.primary:hover{
+    background-color: dodgerblue;
+    cursor: pointer;
+    box-shadow: 1px 0.5px dodgerblue;
+  
+}
+
+.secondary{
+    background-color: gainsboro;
+    color: gray;
+}
+.secondary:hover{
+    background-color: rgb(232, 230, 230);
+    color: black;
+    cursor: pointer;
+}
